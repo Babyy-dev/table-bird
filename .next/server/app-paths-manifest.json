@@ -1,0 +1,6 @@
+{
+  "/page": "app/page.js",
+  "/customer/page": "app/customer/page.js",
+  "/customer/venues/page": "app/customer/venues/page.js",
+  "/customer/bookings/page": "app/customer/bookings/page.js"
+}
